@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Great Gatsby - Vallejo Public Library</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-content">
+        <!-- Logo -->
+        <div class="logo">
+        </div>
+
+        <div class="site-title">
+          <h1>Vallejo Public Library</h1>
+          <p>Book Catalog</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="book.html">Book Catalog</a>
+        <a href="library-card.html">Get a Library Card</a>
+        <a href="contactUs.html">Contact Us</a>
+      </nav>
+    </header>
+
+    <!-- Search Bar -->
+    <div class="search-bar">
+      <h3>SEARCH THE CATALOG</h3>
+      <form class="search-form">
+        <input type="text" class="search-input" placeholder="Enter book title, author, or ISBN...">
+        <button type="submit" class="search-button">SEARCH</button>
+      </form>
+    </div>
+
+    <!-- Main Content -->
+    <main style="padding: 0 20px 20px 20px;">
+      <!-- Book Details -->
+      <article class="content-box">
+        <div class="book-header">
+          <h2>The Great Gatsby</h2>
+          <p class="book-author">by F. Scott Fitzgerald</p>
+          <div class="divider"></div>
+        </div>
+
+        <div class="section-divider">
+          <h3>Book Information</h3>
+          <div class="info-grid">
+            <p><strong>Title:</strong> The Great Gatsby</p>
+            <p><strong>Publication Year:</strong> 1925</p>
+            <p><strong>Author:</strong> F. Scott Fitzgerald</p>
+            <p><strong>Genre:</strong> Classic Fiction, American Literature</p>
+            <p><strong>ISBN:</strong> 978-0-7432-7356-5</p>
+            <p><strong>Pages:</strong> 180</p>
+            <p><strong>Publisher:</strong> Scribner</p>
+            <p><strong>Language:</strong> English</p>
+          </div>
+        </div>
+
+        <!-- Description -->
+        <div class="section-divider">
+          <h3>Description</h3>
+          <p style="font-size: 12px;">
+            The Great Gatsby is a 1925 novel by American writer F. Scott Fitzgerald. Set in the
+            Jazz Age on Long Island, near New York City, the novel depicts first-person narrator Nick
+            Carraway's interactions with mysterious millionaire Jay Gatsby and Gatsby's obsession to
+            reunite with his former lover, Daisy Buchanan.
+          </p>
+          <p style="font-size: 12px;">
+            The story primarily concerns the young and mysterious millionaire Jay Gatsby and his
+            quixotic passion and obsession to reunite with his ex-lover, the beautiful former debutante
+            Daisy Buchanan. Considered to be Fitzgerald's magnum opus, The Great Gatsby explores
+            themes of decadence, idealism, resistance to change, social upheaval, and excess, creating a
+            portrait of the Roaring Twenties that has been described as a cautionary tale regarding the
+            American Dream.
+          </p>
+        </div>
+
+        <div class="section-divider">
+          <h3>Availability</h3>
+          <div class="info-grid">
+            <p><strong>Total Copies:</strong> 5</p>
+            <p><strong>Available Copies:</strong> 2</p>
+            <p><strong>Currently Checked Out:</strong> 3</p>
+            <p><strong>Status:</strong> Available for Reservation</p>
+          </div>
+        </div>
+
+        <div>
+          <h3 style="border-color: #000;">Reserve This Book</h3>
+          <p style="font-size: 12px;">
+            To reserve this book, please enter your library card information below. The book will be held
+            for you at the circulation desk for 3 days.
+          </p>
+
+          <!-- Form -->
+          <div class="form-box" style="background: #fafafa;">
+            <div class="form-group">
+              <label>Library Card Number:</label>
+              <input type="text" placeholder="Enter your 14-digit card number">
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label>Your Name:</label>
+                <input type="text">
+              </div>
+              <div class="form-group">
+                <label>Your Email:</label>
+                <input type="email">
+              </div>
+            </div>
+
+            <div class="form-group" style="width: 50%;">
+              <label>Preferred Pickup Date:</label>
+              <input type="date">
+            </div>
+
+            <button type="submit" class="btn" style="margin-top: 10px;">Reserve This Book</button>
+          </div>
+
+          <p class="form-note">
+            Don't have a library card? <strong><a href="library-card.html">Apply for one here</a></strong>.
+          </p>
+        </div>
+      </article>
+
+      <aside class="recommendations">
+        <h3>You May Also Like</h3>
+        <ul>
+          <li>• To Kill a Mockingbird by Harper Lee</li>
+          <li>• The Catcher in the Rye by J.D. Salinger</li>
+          <li>• 1984 by George Orwell</li>
+          <li>• Pride and Prejudice by Jane Austen</li>
+        </ul>
+      </aside>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-box">
+        <h3>Any Queries?</h3>
+        <p>
+          If you have any Queries about the library card application process, please contact us or call us
+          at (707) 648-4386.
+        </p>
+      </div>
+
+
+      <div class="copyright">
+        <p>
+          Copyright © 2026 The Regents of the Vallejo Public Library. Except where otherwise noted, this
+          work is subject to a Creative Commons Attribution-Noncommercial 4.0 License.
+        </p>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
